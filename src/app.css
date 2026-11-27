@@ -1,0 +1,20 @@
+/*
+app level styles
+layouts, buttons, headings, sections
+*/
+
+.theme {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "Inter", "Noto Sans", sans-serif;
+  line-height: 1.6;
+}
+
+.card {
+  padding: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
